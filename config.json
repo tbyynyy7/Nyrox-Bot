@@ -1,0 +1,80 @@
+{
+  "token": "YOUR_BOT_TOKEN",
+  "clientId": "YOUR_CLIENT_ID",
+  "guildId": "YOUR_GUILD_ID",
+
+  "prefix": "!",
+  "botName": "Nyrox Bot",
+  "embedColor": "#5865F2",
+  "successColor": "#57F287",
+  "errorColor": "#ED4245",
+  "warnColor": "#FEE75C",
+
+  "channels": {
+    "logs": "LOG_CHANNEL_ID",
+    "modLogs": "MOD_LOG_CHANNEL_ID",
+    "welcome": "WELCOME_CHANNEL_ID",
+    "goodbye": "GOODBYE_CHANNEL_ID",
+    "tickets": "TICKET_CATEGORY_ID",
+    "ticketLogs": "TICKET_LOG_CHANNEL_ID",
+    "privateVcCategory": "PRIVATE_VC_CATEGORY_ID"
+  },
+
+  "roles": {
+    "admin": "ADMIN_ROLE_ID",
+    "mod": "MOD_ROLE_ID",
+    "support": "SUPPORT_ROLE_ID",
+    "muted": "MUTED_ROLE_ID",
+    "verified": "VERIFIED_ROLE_ID",
+    "member": "MEMBER_ROLE_ID"
+  },
+
+  "ticket": {
+    "panelChannelId": "PANEL_CHANNEL_ID",
+    "maxTicketsPerUser": 2,
+    "transcriptChannelId": "TRANSCRIPT_CHANNEL_ID"
+  },
+
+  "music": {
+    "maxQueueSize": 100,
+    "defaultVolume": 80,
+    "leaveOnEmpty": true,
+    "leaveOnEmptyDelay": 30000,
+    "leaveOnEnd": true,
+    "leaveOnEndDelay": 60000
+  },
+
+  "autoresponder": [
+    {
+      "trigger": "hello bot",
+      "response": "Hello! Welcome to Nyrox Community! 👋",
+      "matchType": "includes",
+      "caseSensitive": false
+    },
+    {
+      "trigger": "website",
+      "response": "🌐 Our website is coming soon! Stay tuned in Nyrox Community!",
+      "matchType": "includes",
+      "caseSensitive": false
+    },
+    {
+      "trigger": "discord",
+      "response": "📨 You're already in the Nyrox Community server! Invite others: https://discord.gg/yourlink",
+      "matchType": "includes",
+      "caseSensitive": false
+    }
+  ],
+
+  "autoRoles": {
+    "enabled": true,
+    "roles": ["MEMBER_ROLE_ID"],
+    "delay": 0
+  },
+
+  "reactionRoles": [],
+
+  "privateVc": {
+    "createChannelId": "CREATE_VC_CHANNEL_ID",
+    "categoryId": "PRIVATE_VC_CATEGORY_ID"
+  }
+}

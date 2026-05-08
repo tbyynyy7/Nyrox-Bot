@@ -1,0 +1,23 @@
+{
+  "name": "nyrox-community-bot",
+  "version": "1.0.0",
+  "description": "Nyrox Community Discord Bot — Full-featured community bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "discord-player": "^6.6.10",
+    "discord-player-youtubei": "^1.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Nyrox Community",
+  "license": "MIT"
+}
